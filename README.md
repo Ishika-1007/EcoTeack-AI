@@ -1,46 +1,46 @@
-# EcoTeack-AI
-AI-powered smart waste management platform for waste reporting, categorization, and collection tracking.
+EcoTeack-AI
 
 EcoTrack AI – Smart Waste Management Platform
 
 About the Project
 
-EcoTrack AI is an AI-powered web application designed to make waste management more organized and efficient. It helps users report waste-related problems, identify waste categories, and track collection requests.
+EcoTrack AI is a smart waste management platform designed to make waste reporting and collection more organised and efficient. It helps users report waste-related problems and supports better waste management in campus and community areas.
 
 Problem Statement
 
-Improper waste disposal and inefficient waste collection create environmental problems. People often face difficulties reporting waste issues, identifying proper disposal methods, and tracking collection requests. EcoTrack AI aims to provide a simple digital solution to these problems.
+Improper waste disposal and inefficient waste collection create environmental problems. People often face difficulties reporting waste issues and tracking collection requests. EcoTrack AI aims to provide a simple digital solution to these problems.
 
 Objectives
 
 - Promote responsible waste disposal.
 - Simplify waste reporting.
-- Provide AI-based waste categorization.
+- Explore AI-based waste categorisation.
 - Improve waste collection tracking.
-- Help administrators manage waste reports.
+- Support cleaner campus and community environments.
 
-Core Features
+Planned Features
 
-- User Registration and Login
 - Waste Reporting
-- AI-Based Waste Categorization
+- AI-Based Waste Categorisation using Gemini
+- Disposal Suggestions
 - Collection Status Tracking
 - Admin Dashboard
 
-Technologies Used
+Technologies
 
-- React.js
-- Tailwind CSS
+- HTML
+- CSS
+- JavaScript
 - Node.js
 - Express.js
-- MongoDB
-- Google Gemini API
-- JWT Authentication
+- GitHub
 
 Project Status
 
-Currently in the initial development phase.
+Currently in the initial development phase. More features and technologies will be added during future development.
 
 Developer
 
-EcoTrack AI – AI-Assisted Full Stack Web Development Internship Project
+Ishika Mehra
+
+AI-Assisted Full Stack Web Development Internship – TBI-GEU, 2026
